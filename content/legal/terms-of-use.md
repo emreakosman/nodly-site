@@ -41,7 +41,7 @@ Angle measurements are estimates based on AirPods and iPhone sensors. We don't g
 - Eligible users get a **7-day free trial**. The trial can be used once per subscription group and Apple Account.
 - Payment is charged to your Apple Account when you confirm the purchase (or when the trial ends, if you have one).
 - Your subscription renews automatically unless you cancel **at least 24 hours** before the end of the current period. The renewal is charged within the 24 hours before the period ends.
-- You can manage or cancel your subscription in iOS Settings › [your name] › Subscriptions, or in the App under Settings › Manage Subscription. Cancellation takes effect at the end of the current period; you keep access until then.
+- You can manage or cancel your subscription in iOS Settings › [your name] › Subscriptions, or in the App under Settings › Nodly Pro. Cancellation takes effect at the end of the current period; you keep access until then.
 - If you buy a subscription during a free trial, the rest of the trial ends.
 - If prices go up, Apple will notify you in advance and ask for your consent where required.
 

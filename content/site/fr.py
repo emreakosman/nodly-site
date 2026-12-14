@@ -2,12 +2,12 @@
 
 SUPPORT = """# Assistance
 
-Une question, ou quelque chose ne fonctionne pas ? Écrivez-nous à **ectech.nodly@gmail.com** ; nous répondons en général sous deux jours ouvrés. S’il s’agit de votre abonnement, joignez l’identifiant anonyme affiché dans l’app sous Réglages › Assistance, afin que nous retrouvions votre dossier.
+Une question, ou quelque chose ne fonctionne pas ? Écrivez-nous à **ectech.nodly@gmail.com** ; nous répondons en général sous deux jours ouvrés.
 
 ## Abonnement
 
 ### Résilier votre abonnement
-Ouvrez Réglages d’iOS › [votre nom] › Abonnements, choisissez Nodly et touchez Annuler l’abonnement. Vous pouvez aussi y accéder depuis Réglages › Gérer l’abonnement dans l’app. Vous gardez l’accès jusqu’à la fin de la période en cours.
+Ouvrez Réglages d’iOS › [votre nom] › Abonnements, choisissez Nodly et touchez Annuler l’abonnement. Vous pouvez aussi y accéder depuis Réglages › Nodly Pro dans l’app. Vous gardez l’accès jusqu’à la fin de la période en cours.
 
 ### Restaurer vos achats
 Sur un nouvel appareil ou après une réinstallation, connectez-vous avec le même compte Apple et touchez Restaurer les achats sur l’écran d’abonnement de l’app.

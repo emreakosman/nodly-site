@@ -41,7 +41,7 @@ Le misurazioni degli angoli sono stime basate sui sensori degli AirPods e dell�
 - Gli utenti idonei hanno diritto a una **prova gratuita di 7 giorni**. La prova può essere utilizzata una sola volta per gruppo di abbonamenti e per Apple Account.
 - Il pagamento viene addebitato sul Suo Apple Account alla conferma dell’acquisto (o al termine della prova, se prevista).
 - L’abbonamento si rinnova automaticamente a meno che non venga annullato **almeno 24 ore** prima della fine del periodo in corso. Il rinnovo viene addebitato nelle 24 ore precedenti la fine del periodo.
-- Può gestire o annullare l’abbonamento in Impostazioni di iOS › [il Suo nome] › Abbonamenti, oppure nell’App in Impostazioni › Gestisci abbonamento. L’annullamento ha effetto alla fine del periodo in corso; fino ad allora l’accesso resta attivo.
+- Può gestire o annullare l’abbonamento in Impostazioni di iOS › [il Suo nome] › Abbonamenti, oppure nell’App in Impostazioni › Nodly Pro. L’annullamento ha effetto alla fine del periodo in corso; fino ad allora l’accesso resta attivo.
 - Se acquista un abbonamento durante una prova gratuita, la parte restante della prova termina.
 - In caso di aumento dei prezzi, Apple La avviserà in anticipo e, ove richiesto, Le chiederà il consenso.
 

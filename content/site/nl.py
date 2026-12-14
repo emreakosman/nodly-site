@@ -2,12 +2,12 @@
 
 SUPPORT = """# Support
 
-Hebt u een vraag of werkt er iets niet? Schrijf ons op **ectech.nodly@gmail.com**; we antwoorden zo snel mogelijk, meestal binnen twee werkdagen. Gaat het om uw abonnement, vermeld dan de anonieme ID die in de app staat onder Instellingen › Support, zodat we het juiste record kunnen vinden.
+Hebt u een vraag of werkt er iets niet? Schrijf ons op **ectech.nodly@gmail.com**; we antwoorden zo snel mogelijk, meestal binnen twee werkdagen.
 
 ## Abonnement
 
 ### Uw abonnement opzeggen
-Open in iOS Instellingen › [uw naam] › Abonnementen, kies Nodly en tik op 'Zeg abonnement op'. U komt er ook via Instellingen › Beheer abonnement in de app. U houdt toegang tot het einde van de lopende periode.
+Open in iOS Instellingen › [uw naam] › Abonnementen, kies Nodly en tik op 'Zeg abonnement op'. U komt er ook via Instellingen › Nodly Pro in de app. U houdt toegang tot het einde van de lopende periode.
 
 ### Uw aankopen herstellen
 Log op een nieuw apparaat of na opnieuw installeren in met dezelfde Apple Account en tik in de app op het abonnementsscherm op 'Herstel aankopen'.

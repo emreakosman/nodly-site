@@ -89,7 +89,7 @@ Nodly hesap kullanmadığı için bazı verilerinizi doğrudan cihazınızdan y�
 - **Tüm cihaz verilerini silmek:** Uygulamayı silmeniz yeterlidir. iCloud'daki kopyayı iOS Ayarlar › [adınız] › iCloud › Hesap Depolamasını Yönet › Nodly üzerinden silebilirsiniz.
 - **Aboneliği iptal etmek:** iOS Ayarlar › [adınız] › Abonelikler.
 
-Diğer talepleriniz için ectech.nodly@gmail.com adresine yazın. Kimliğinizi bilmediğimiz için, talebinizle ilgili kaydı bulabilmemiz adına Uygulama'daki Ayarlar › Destek bölümünde görünen anonim kimliği iletmeniz gerekebilir. Talepleri en geç 30 gün içinde yanıtlarız.
+Diğer talepleriniz için ectech.nodly@gmail.com adresine yazın. Talepleri en geç 30 gün içinde yanıtlarız.
 
 ## 6. Güvenlik
 

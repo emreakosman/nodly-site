@@ -41,7 +41,7 @@ Winkelmessungen sind Schätzungen auf Grundlage der Sensoren von AirPods und iPh
 - Berechtigte Nutzerinnen und Nutzer erhalten einen **kostenlosen Probezeitraum von 7 Tagen**. Er kann pro Abo-Gruppe und Apple Account einmal genutzt werden.
 - Die Zahlung wird Ihrem Apple Account belastet, sobald Sie den Kauf bestätigen (oder, falls Sie einen Probezeitraum haben, wenn dieser endet).
 - Ihr Abonnement verlängert sich automatisch, sofern Sie nicht **mindestens 24 Stunden** vor Ende des laufenden Zeitraums kündigen. Die Verlängerung wird innerhalb der 24 Stunden vor Ende des Zeitraums berechnet.
-- Sie verwalten oder kündigen Ihr Abonnement unter iOS-Einstellungen › [Ihr Name] › Abonnements oder in der App unter Einstellungen › Abonnement verwalten. Die Kündigung wird zum Ende des laufenden Zeitraums wirksam; bis dahin behalten Sie den Zugang.
+- Sie verwalten oder kündigen Ihr Abonnement unter iOS-Einstellungen › [Ihr Name] › Abonnements oder in der App unter Einstellungen › Nodly Pro. Die Kündigung wird zum Ende des laufenden Zeitraums wirksam; bis dahin behalten Sie den Zugang.
 - Kaufen Sie während eines Probezeitraums ein Abonnement, endet der restliche Probezeitraum.
 - Steigen die Preise, informiert Apple Sie vorab und holt, wo erforderlich, Ihre Zustimmung ein.
 

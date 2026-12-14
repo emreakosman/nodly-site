@@ -41,7 +41,7 @@ Hoekmetingen zijn schattingen op basis van de sensoren van AirPods en iPhone. We
 - Wie in aanmerking komt, krijgt een **gratis proefperiode van 7 dagen**. De proefperiode kan eenmaal per abonnementsgroep en Apple Account worden gebruikt.
 - De betaling wordt bij uw Apple Account in rekening gebracht wanneer u de aankoop bevestigt (of wanneer de proefperiode afloopt, als u die hebt).
 - Uw abonnement wordt automatisch verlengd, tenzij u **ten minste 24 uur** voor het einde van de lopende periode opzegt. De verlenging wordt in rekening gebracht binnen de 24 uur voordat de periode eindigt.
-- U kunt uw abonnement beheren of opzeggen in iOS via Instellingen › [uw naam] › Abonnementen, of in de App via Instellingen › Beheer abonnement. Een opzegging gaat in aan het einde van de lopende periode; tot dan houdt u toegang.
+- U kunt uw abonnement beheren of opzeggen in iOS via Instellingen › [uw naam] › Abonnementen, of in de App via Instellingen › Nodly Pro. Een opzegging gaat in aan het einde van de lopende periode; tot dan houdt u toegang.
 - Als u tijdens een gratis proefperiode een abonnement koopt, vervalt de rest van de proefperiode.
 - Als de prijzen stijgen, brengt Apple u vooraf op de hoogte en vraagt het uw toestemming waar dat vereist is.
 

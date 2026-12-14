@@ -2,12 +2,12 @@
 
 SUPPORT = """# Support
 
-Haben Sie eine Frage, oder funktioniert etwas nicht? Schreiben Sie uns an **ectech.nodly@gmail.com**; wir antworten meist innerhalb von zwei Werktagen. Geht es um Ihr Abonnement, fügen Sie bitte die anonyme Kennung aus der App (Einstellungen › Support) hinzu, damit wir den richtigen Eintrag finden.
+Haben Sie eine Frage, oder funktioniert etwas nicht? Schreiben Sie uns an **ectech.nodly@gmail.com**; wir antworten meist innerhalb von zwei Werktagen.
 
 ## Abonnement
 
 ### Abonnement kündigen
-Öffnen Sie iOS-Einstellungen › [Ihr Name] › Abonnements, wählen Sie Nodly und tippen Sie auf „Abo kündigen“. Sie gelangen auch über Einstellungen › Abonnement verwalten in der App dorthin. Der Zugang bleibt bis zum Ende des laufenden Zeitraums erhalten.
+Öffnen Sie iOS-Einstellungen › [Ihr Name] › Abonnements, wählen Sie Nodly und tippen Sie auf „Abo kündigen“. Sie gelangen auch über Einstellungen › Nodly Pro in der App dorthin. Der Zugang bleibt bis zum Ende des laufenden Zeitraums erhalten.
 
 ### Käufe wiederherstellen
 Melden Sie sich auf einem neuen Gerät oder nach einer Neuinstallation mit demselben Apple Account an und tippen Sie auf dem Abo-Bildschirm der App auf „Käufe wiederherstellen“.

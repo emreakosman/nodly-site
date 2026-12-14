@@ -2,12 +2,12 @@
 
 SUPPORT = """# Soporte
 
-¿Tiene una pregunta o algo no funciona? Escríbanos a **ectech.nodly@gmail.com**; solemos responder en dos días laborables. Si se trata de su suscripción, incluya el identificador anónimo que aparece en la app en Ajustes › Soporte para que podamos encontrar su registro.
+¿Tiene una pregunta o algo no funciona? Escríbanos a **ectech.nodly@gmail.com**; solemos responder en dos días laborables.
 
 ## Suscripción
 
 ### Cancelar la suscripción
-Abra Ajustes (Configuración) de iOS › [su nombre] › Suscripciones, elija Nodly y toque Cancelar suscripción. También puede llegar desde Ajustes › Gestionar suscripción en la app. Mantiene el acceso hasta el final del periodo en curso.
+Abra Ajustes (Configuración) de iOS › [su nombre] › Suscripciones, elija Nodly y toque Cancelar suscripción. También puede llegar desde Ajustes › Nodly Pro en la app. Mantiene el acceso hasta el final del periodo en curso.
 
 ### Restaurar compras
 En un dispositivo nuevo o tras reinstalar la app, inicie sesión con la misma cuenta de Apple y toque Restaurar compras en la pantalla de suscripción de la app.

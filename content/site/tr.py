@@ -2,12 +2,12 @@
 
 SUPPORT = """# Destek
 
-Bir sorunuz mu var, ya da bir şey çalışmıyor mu? **ectech.nodly@gmail.com** adresine yazın; genellikle iki iş günü içinde yanıtlarız. Konu aboneliğinizle ilgiliyse, kaydınızı bulabilmemiz için uygulamada Ayarlar › Destek bölümünde görünen anonim kimliği de ekleyin.
+Bir sorunuz mu var, ya da bir şey çalışmıyor mu? **ectech.nodly@gmail.com** adresine yazın; genellikle iki iş günü içinde yanıtlarız.
 
 ## Abonelik
 
 ### Aboneliği iptal etmek
-iOS Ayarlar › [adınız] › Abonelikler bölümünü açın, Nodly'yi seçin ve Aboneliği İptal Et'e dokunun. Uygulamadaki Ayarlar › Aboneliği Yönet bölümünden de aynı yere ulaşabilirsiniz. Erişiminiz mevcut dönemin sonuna kadar sürer.
+iOS Ayarlar › [adınız] › Abonelikler bölümünü açın, Nodly'yi seçin ve Aboneliği İptal Et'e dokunun. Uygulamadaki Ayarlar › Nodly Pro bölümünden de aynı yere ulaşabilirsiniz. Erişiminiz mevcut dönemin sonuna kadar sürer.
 
 ### Satın alımları geri yüklemek
 Yeni bir cihazda ya da uygulamayı yeniden yükledikten sonra aynı Apple Hesabı ile giriş yapın ve uygulamadaki abonelik ekranında Satın Alımları Geri Yükle'ye dokunun.

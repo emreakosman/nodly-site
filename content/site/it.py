@@ -2,12 +2,12 @@
 
 SUPPORT = """# Assistenza
 
-Ha una domanda o qualcosa non funziona? Ci scriva a **ectech.nodly@gmail.com**: risponderemo il prima possibile, di solito entro due giorni lavorativi. Se riguarda l’abbonamento, indichi l’ID anonimo che trova nell’app in Impostazioni › Assistenza, così potremo trovare i dati giusti.
+Ha una domanda o qualcosa non funziona? Ci scriva a **ectech.nodly@gmail.com**: risponderemo il prima possibile, di solito entro due giorni lavorativi.
 
 ## Abbonamento
 
 ### Annullare l’abbonamento
-Apra Impostazioni di iOS › [il Suo nome] › Abbonamenti, scelga Nodly e tocchi Annulla abbonamento. Può arrivarci anche dall’app, in Impostazioni › Gestisci abbonamento. L’accesso resta attivo fino alla fine del periodo in corso.
+Apra Impostazioni di iOS › [il Suo nome] › Abbonamenti, scelga Nodly e tocchi Annulla abbonamento. Può arrivarci anche dall’app, in Impostazioni › Nodly Pro. L’accesso resta attivo fino alla fine del periodo in corso.
 
 ### Ripristinare gli acquisti
 Su un nuovo dispositivo o dopo aver reinstallato l’app, acceda con lo stesso Apple Account e tocchi Ripristina acquisti nella schermata dell’abbonamento nell’app.

@@ -41,7 +41,7 @@ Les mesures d’angle sont des estimations fondées sur les capteurs des AirPods
 - Les utilisateurs éligibles bénéficient d’un **essai gratuit de 7 jours**. L’essai ne peut être utilisé qu’une fois par groupe d’abonnements et par compte Apple.
 - Le paiement est débité de votre compte Apple lorsque vous confirmez l’achat (ou à la fin de l’essai, le cas échéant).
 - Votre abonnement se renouvelle automatiquement, sauf si vous le résiliez **au moins 24 heures** avant la fin de la période en cours. Le renouvellement est facturé dans les 24 heures qui précèdent la fin de la période.
-- Vous pouvez gérer ou résilier votre abonnement dans Réglages d’iOS › [votre nom] › Abonnements, ou dans l’App sous Réglages › Gérer l’abonnement. La résiliation prend effet à la fin de la période en cours ; vous gardez l’accès jusque-là.
+- Vous pouvez gérer ou résilier votre abonnement dans Réglages d’iOS › [votre nom] › Abonnements, ou dans l’App sous Réglages › Nodly Pro. La résiliation prend effet à la fin de la période en cours ; vous gardez l’accès jusque-là.
 - Si vous souscrivez un abonnement pendant l’essai gratuit, le reste de l’essai prend fin.
 - En cas de hausse de prix, Apple vous prévient à l’avance et vous demande votre accord lorsque c’est nécessaire.
 

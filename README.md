@@ -52,4 +52,4 @@ Bağlantıların hepsi göreli olduğu için site hem alt yolda hem de kendi ala
 ## Yayından önce
 
 - Yasal metinler taslaktır; yayından önce bir avukata kontrol ettirilmesi önerilir (bkz. Nodly/legal/README.md).
-- Destek sayfası, uygulamada henüz yapılmamış abonelik ekranındaki "Satın Alımları Geri Yükle" ve Ayarlar › Aboneliği Yönet adımlarını anlatıyor; abonelik ekranı yapılınca bu adlar kontrol edilmeli.
+- Destek sayfası, abonelik ekranındaki "Satın Alımları Geri Yükle" ve Ayarlar › Nodly Pro adımlarını anlatıyor; uygulamada bu adlar değişirse sayfa da güncellenmeli.

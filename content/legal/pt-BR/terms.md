@@ -41,7 +41,7 @@ As medições de ângulo são estimativas baseadas nos sensores dos AirPods e do
 - Usuários elegíveis têm um **teste grátis de 7 dias**. O teste pode ser usado uma vez por grupo de assinaturas e por Conta Apple.
 - O pagamento é cobrado na sua Conta Apple quando você confirma a compra (ou quando o teste grátis termina, se você tiver um).
 - Sua assinatura é renovada automaticamente, a menos que você a cancele **pelo menos 24 horas** antes do fim do período atual. A renovação é cobrada nas 24 horas que antecedem o fim do período.
-- Você pode gerenciar ou cancelar sua assinatura em Ajustes do iOS › [seu nome] › Assinaturas ou no App, em Ajustes › Gerenciar Assinatura. O cancelamento vale a partir do fim do período atual; até lá, você mantém o acesso.
+- Você pode gerenciar ou cancelar sua assinatura em Ajustes do iOS › [seu nome] › Assinaturas ou no App, em Ajustes › Nodly Pro. O cancelamento vale a partir do fim do período atual; até lá, você mantém o acesso.
 - Se você comprar uma assinatura durante um teste grátis, o restante do teste termina.
 - Se os preços aumentarem, a Apple avisará você com antecedência e pedirá seu consentimento quando necessário.
 

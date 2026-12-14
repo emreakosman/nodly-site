@@ -41,7 +41,7 @@ Las mediciones de ángulo son estimaciones basadas en los sensores de los AirPod
 - Los usuarios que reúnan los requisitos disponen de una **prueba gratuita de 7 días**. La prueba puede usarse una vez por grupo de suscripción y cuenta de Apple.
 - El pago se carga a su cuenta de Apple al confirmar la compra (o al terminar la prueba, si la tiene).
 - La suscripción se renueva automáticamente salvo que la cancele **al menos 24 horas** antes del final del periodo en curso. La renovación se cobra en las 24 horas anteriores al final del periodo.
-- Puede gestionar o cancelar la suscripción en Ajustes (Configuración) de iOS › [su nombre] › Suscripciones, o en la App en Ajustes › Gestionar suscripción. La cancelación surte efecto al final del periodo en curso; mantiene el acceso hasta entonces.
+- Puede gestionar o cancelar la suscripción en Ajustes (Configuración) de iOS › [su nombre] › Suscripciones, o en la App en Ajustes › Nodly Pro. La cancelación surte efecto al final del periodo en curso; mantiene el acceso hasta entonces.
 - Si compra una suscripción durante la prueba gratuita, el resto de la prueba termina.
 - Si los precios suben, Apple se lo comunicará con antelación y le pedirá su consentimiento cuando sea necesario.
 

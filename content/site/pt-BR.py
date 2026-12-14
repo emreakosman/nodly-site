@@ -2,12 +2,12 @@
 
 SUPPORT = """# Suporte
 
-Tem alguma dúvida ou algo não está funcionando? Escreva para **ectech.nodly@gmail.com** e responderemos o quanto antes, normalmente em até dois dias úteis. Se for sobre a sua assinatura, inclua o ID anônimo exibido no app em Ajustes › Suporte, para encontrarmos o registro certo.
+Tem alguma dúvida ou algo não está funcionando? Escreva para **ectech.nodly@gmail.com** e responderemos o quanto antes, normalmente em até dois dias úteis.
 
 ## Assinatura
 
 ### Cancelar a assinatura
-Abra Ajustes do iOS › [seu nome] › Assinaturas, escolha o Nodly e toque em Cancelar Assinatura. Você também pode chegar lá pelo app, em Ajustes › Gerenciar Assinatura. O acesso continua até o fim do período atual.
+Abra Ajustes do iOS › [seu nome] › Assinaturas, escolha o Nodly e toque em Cancelar Assinatura. Você também pode chegar lá pelo app, em Ajustes › Nodly Pro. O acesso continua até o fim do período atual.
 
 ### Restaurar compras
 Em um novo dispositivo ou depois de reinstalar o app, entre com a mesma Conta Apple e toque em Restaurar Compras na tela de assinatura do app.

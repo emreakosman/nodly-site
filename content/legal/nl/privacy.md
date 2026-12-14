@@ -89,7 +89,7 @@ Omdat Nodly geen accounts heeft, kunt u veel van uw gegevens rechtstreeks op uw 
 - **Alle gegevens op het apparaat verwijderen:** verwijder de App. Om de kopie in iCloud te verwijderen, gaat u in iOS naar Instellingen › [uw naam] › iCloud › Beheer accountopslag › Nodly.
 - **Uw abonnement opzeggen:** in iOS via Instellingen › [uw naam] › Abonnementen.
 
-Voor elk ander verzoek kunt u e-mailen naar ectech.nodly@gmail.com. Omdat we niet weten wie u bent, kunnen we u vragen de anonieme ID te sturen die in de App staat onder Instellingen › Support, zodat we het bijbehorende record kunnen vinden. We antwoorden binnen 30 dagen.
+Voor elk ander verzoek kunt u e-mailen naar ectech.nodly@gmail.com. We antwoorden binnen 30 dagen.
 
 ## 6. Beveiliging
 

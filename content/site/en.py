@@ -2,12 +2,12 @@
 
 SUPPORT = """# Support
 
-Have a question or something isn't working? Write to us at **ectech.nodly@gmail.com** and we'll reply as soon as we can, usually within two business days. If it's about your subscription, include the anonymous ID shown in the app under Settings › Support, so we can find the right record.
+Have a question or something isn't working? Write to us at **ectech.nodly@gmail.com** and we'll reply as soon as we can, usually within two business days.
 
 ## Subscription
 
 ### Cancel your subscription
-Open iOS Settings › [your name] › Subscriptions, choose Nodly and tap Cancel Subscription. You can also get there from Settings › Manage Subscription in the app. You keep access until the end of the current period.
+Open iOS Settings › [your name] › Subscriptions, choose Nodly and tap Cancel Subscription. You can also get there from Settings › Nodly Pro in the app. You keep access until the end of the current period.
 
 ### Restore your purchases
 On a new device or after reinstalling, sign in with the same Apple Account and tap Restore Purchases on the subscription screen in the app.

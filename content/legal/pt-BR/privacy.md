@@ -89,7 +89,7 @@ Como o Nodly não tem contas, você pode gerenciar boa parte dos seus dados dire
 - **Apagar todos os dados do dispositivo:** apague o App. Para apagar a cópia no iCloud, vá a Ajustes do iOS › [seu nome] › iCloud › Gerenciar Armazenamento da Conta › Nodly.
 - **Cancelar a assinatura:** Ajustes do iOS › [seu nome] › Assinaturas.
 
-Para qualquer outro pedido, escreva para ectech.nodly@gmail.com. Como não sabemos quem você é, podemos pedir que você envie o ID anônimo exibido no App em Ajustes › Suporte para encontrarmos o registro correspondente. Respondemos em até 30 dias.
+Para qualquer outro pedido, escreva para ectech.nodly@gmail.com. Respondemos em até 30 dias.
 
 ## 6. Segurança
 

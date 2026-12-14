@@ -41,7 +41,7 @@ Açı ölçümleri, AirPods ve iPhone sensörlerine dayanan tahminlerdir. Ölç�
 - Uygun kullanıcılara **7 günlük ücretsiz deneme** sunulur. Deneme hakkı, abonelik grubu başına ve Apple Hesabı başına bir kez kullanılabilir.
 - Ödeme, satın alma onaylandığında (deneme varsa deneme sona erdiğinde) Apple Hesabınızdan alınır.
 - Abonelik, dönem bitiminden **en az 24 saat önce** iptal edilmediği sürece otomatik olarak yenilenir. Yenileme ücreti, dönem bitiminden önceki 24 saat içinde Apple Hesabınızdan tahsil edilir.
-- Aboneliğinizi iOS Ayarlar › [adınız] › Abonelikler bölümünden veya Uygulama'daki Ayarlar › Aboneliği Yönet üzerinden yönetebilir ve iptal edebilirsiniz. İptal, mevcut dönemin sonunda geçerli olur; o tarihe kadar erişiminiz devam eder.
+- Aboneliğinizi iOS Ayarlar › [adınız] › Abonelikler bölümünden veya Uygulama'daki Ayarlar › Nodly Pro üzerinden yönetebilir ve iptal edebilirsiniz. İptal, mevcut dönemin sonunda geçerli olur; o tarihe kadar erişiminiz devam eder.
 - Ücretsiz deneme sırasında abonelik satın alırsanız denemenin kalan kısmı sona erer.
 - Fiyat artışlarında Apple sizi önceden bilgilendirir ve gerektiğinde onayınızı ister.
 

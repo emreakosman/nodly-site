@@ -89,7 +89,7 @@ Da Nodly keine Accounts hat, können Sie viele Ihrer Daten direkt auf Ihrem Ger�
 - **Alle Daten auf dem Gerät löschen:** Löschen Sie die App. Um die Kopie in iCloud zu löschen, gehen Sie zu iOS-Einstellungen › [Ihr Name] › iCloud › Accountspeicher verwalten › Nodly.
 - **Abonnement kündigen:** iOS-Einstellungen › [Ihr Name] › Abonnements.
 
-Für alle anderen Anliegen schreiben Sie an ectech.nodly@gmail.com. Da wir nicht wissen, wer Sie sind, bitten wir Sie eventuell, uns die anonyme Kennung aus der App (Einstellungen › Support) zu senden, damit wir den zugehörigen Eintrag finden. Wir antworten innerhalb von 30 Tagen.
+Für alle anderen Anliegen schreiben Sie an ectech.nodly@gmail.com. Wir antworten innerhalb von 30 Tagen.
 
 ## 6. Sicherheit
 
