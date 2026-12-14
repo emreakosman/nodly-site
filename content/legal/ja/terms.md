@@ -2,12 +2,12 @@
 title: 利用規約
 slug: /ja/terms
 lang: ja
-effective: "{{EFFECTIVE_DATE}}"
+effective: "2026年12月14日"
 ---
 
 # Nodly 利用規約
 
-**施行日：** {{EFFECTIVE_DATE}}
+**施行日：** 2026年12月14日
 
 iOSアプリ「Nodly」（以下「本アプリ」）をダウンロードまたは利用することにより、利用者は本規約に同意したものとみなされます。同意されない場合は、本アプリを利用しないでください。
 
@@ -88,4 +88,4 @@ Nodlyはデスクワークをする人のための休憩コーチです。首、
 
 ## 12. お問い合わせ
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

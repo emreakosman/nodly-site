@@ -2,7 +2,7 @@
 
 SUPPORT = """# Destek
 
-Bir sorunuz mu var, ya da bir şey çalışmıyor mu? **{{EMAIL}}** adresine yazın; genellikle iki iş günü içinde yanıtlarız. Konu aboneliğinizle ilgiliyse, kaydınızı bulabilmemiz için uygulamada Ayarlar › Destek bölümünde görünen anonim kimliği de ekleyin.
+Bir sorunuz mu var, ya da bir şey çalışmıyor mu? **ectech.nodly@gmail.com** adresine yazın; genellikle iki iş günü içinde yanıtlarız. Konu aboneliğinizle ilgiliyse, kaydınızı bulabilmemiz için uygulamada Ayarlar › Destek bölümünde görünen anonim kimliği de ekleyin.
 
 ## Abonelik
 
@@ -86,7 +86,7 @@ T = dict(
            ("Kendi hızınızda", "Hareketler yavaş ve rahat olmalı. Bir şey ters gelirse hemen durun; Nodly sizi asla zorlamaz."),
            ("Tıbbi cihaz değil", "Nodly bir wellness uygulamasıdır; hiçbir rahatsızlığı teşhis etmez ya da tedavi etmez. Boynunuzla ilgili bir rahatsızlığınız varsa önce bir sağlık profesyoneline danışın.")],
     legal_e="Yasal", legal_h="Kısaca bilmeniz gerekenler.",
-    legal=[("privacy", "Gizlilik Politikası", "Hesap yok, hareket verileriniz cihazınızdan çıkmaz. Anonim kullanım istatistiklerini yalnızca izin verirseniz toplarız. Reklam, takip ve veri satışı yok."),
+    legal=[("privacy", "Gizlilik Politikası", "Hesap yok, hareket verileriniz cihazınızdan çıkmaz. Reklam, takip ve veri satışı yok."),
            ("terms", "Kullanım Koşulları", "Nodly aylık ya da yıllık abonelikle sunulur; uygun kullanıcılara 7 gün ücretsiz deneme vardır. Aboneliğinizi App Store hesap ayarlarınızdan istediğiniz zaman iptal edebilirsiniz."),
            ("health", "Sağlık ve güvenlik", "Hareketleri yavaş ve yalnızca rahat hissettiğiniz aralıkta yapın. Ağrı, baş dönmesi ya da uyuşma hissederseniz hemen durun.")],
     more="Tamamını okuyun",

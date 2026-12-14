@@ -2,28 +2,27 @@
 title: Privacy Policy
 slug: /privacy
 lang: en
-effective: "{{EFFECTIVE_DATE}}"
+effective: "December 14, 2026"
 ---
 
 # Nodly Privacy Policy
 
-**Effective date:** {{EFFECTIVE_DATE}}
+**Effective date:** December 14, 2026
 
-This policy explains what data is processed when you use the Nodly iOS app (the "App") and the {{DOMAIN}} website, why it is processed, and what your rights are.
+This policy explains what data is processed when you use the Nodly iOS app (the "App") and the emreakosman.github.io/nodly-site website, why it is processed, and what your rights are.
 
 ## In short
 
 - **No account.** You don't give us your name, email or phone number to use Nodly.
 - **Your motion data stays on your device.** Head movement and angle data from your AirPods and iPhone is processed only on your device. We can't see it and we never send it to any server.
-- **With your permission, we collect anonymous usage statistics to improve the App.** We ask when you first open the App; if you say no, no usage data is sent. These statistics contain no motion data and are not tied to your identity. You can change your choice in Settings at any time.
 - **To verify your subscription,** purchase information is processed by our subscription provider, RevenueCat. We never see your payment details; Apple handles payment.
 - **No ads, no tracking, no selling of data.**
 
 ## 1. Who is responsible
 
 Emre Akosman (individual developer)
-Address: {{ADDRESS}}
-Email: {{EMAIL}}
+Address: Hürriyet, Garip. 34876 İstanbul
+Email: ectech.nodly@gmail.com
 
 ## 2. What we process and why
 
@@ -33,26 +32,14 @@ When you grant Motion permission, the App uses motion sensor data from your AirP
 
 - Raw sensor data is processed in real time and not stored.
 - Session summaries (exercise duration, repetitions, angles reached, upright time, streaks) are stored on your device.
-- This data is **not** sent to us or to our analytics or subscription providers.
+- This data is **not** sent to us or to our subscription provider.
 - You can still use the neck exercises and the sensor-free breaks without Motion permission. You can revoke the permission at any time in iOS Settings.
 
 ### 2.2 iCloud backup and sync
 
 If iCloud is on, your exercise history, session summaries and app settings are stored in **your private iCloud space** through Apple's iCloud service and synced across devices signed in to the same Apple Account. We cannot access this space. iCloud data is subject to Apple's privacy policy. You can turn sync off in iOS Settings › [your name] › iCloud.
 
-### 2.3 Anonymous usage statistics (PostHog)
-
-**Only if you allow it,** we use PostHog to understand which parts of the App are used and to find bugs. We ask for your permission when you first open the App; if you decline or later withdraw it, no usage data is sent.
-
-- **Collected:** In-app events (e.g. "onboarding step completed", "exercise started", "subscription screen viewed"), app version, iOS version, device model, language and region setting, and a random anonymous ID created when the App is installed.
-- **Not collected:** Motion or angle data, your name, email, Apple Account details, advertising identifier (IDFA) or location. Session replay is off.
-- **IP address:** Your IP address is not stored and is not used to estimate your location.
-- **Purpose:** Improving the App, finding bugs, understanding usage trends.
-- **Withdraw permission:** Turn off Settings › Privacy › "Share anonymous usage data" and this data is no longer sent.
-- **Server location:** European Union (Germany).
-- **Retention:** 12 months.
-
-### 2.4 Subscription and purchase information (Apple and RevenueCat)
+### 2.3 Subscription and purchase information (Apple and RevenueCat)
 
 Nodly's content is offered by subscription. Apple handles payment. We never see your card or bank details.
 
@@ -64,26 +51,21 @@ We use RevenueCat, Inc. (USA) to check whether your subscription is active. Reve
 
 **Purpose:** Verifying your subscription, managing your trial eligibility and restoring purchases. **Retention:** For as long as the subscription relationship lasts and afterwards for as long as legal obligations require.
 
-### 2.5 Notifications, Siri and Shortcuts
+### 2.4 Notifications, Siri and Shortcuts
 
 Reminders and notifications are scheduled on your device; notification content is not sent to a server. Siri, Shortcuts, Live Activities and widgets run through Apple's system features.
 
-### 2.6 Crash reports
+### 2.5 Crash reports
 
 If "Share With App Developers" is on in your iPhone settings, Apple shares anonymous crash reports with us through App Store Connect. You can manage this in iOS Settings › Privacy & Security › Analytics & Improvements.
 
-### 2.7 When you contact us
+### 2.6 When you contact us
 
 If you email us for support, your email address and message are used only to reply to you and are kept for up to 2 years after the matter is closed.
-
-### 2.8 Website and waitlist
-
-If you join the waitlist on {{DOMAIN}}, we use your email address only to tell you when Nodly launches and about important updates. You can unsubscribe through the link in any email or by writing to us. The list is hosted by {{WAITLIST_PROVIDER}}.
 
 ## 3. Legal bases
 
 - **Performance of a contract** (GDPR Art. 6(1)(b); KVKK Art. 5(2)(c)): verifying subscriptions, handling support requests.
-- **Consent** (GDPR Art. 6(1)(a); KVKK Art. 5(1)): anonymous usage statistics and waitlist emails. You can withdraw consent at any time; this doesn't affect processing before withdrawal.
 - **Legal obligation** (GDPR Art. 6(1)(c); KVKK Art. 5(2)(ç)): tax and accounting records.
 
 ## 4. Sharing
@@ -94,8 +76,6 @@ We don't sell your data or share it for advertising. We share it only with the p
 |---|---|---|
 | Apple Inc. | Payment, App Store, iCloud, crash reports | USA and other countries |
 | RevenueCat, Inc. | Subscription verification | USA |
-| PostHog Inc. | Anonymous usage statistics | EU (Germany) |
-| {{WAITLIST_PROVIDER}} | Waitlist emails | {{LOCATION}} |
 
 International transfers rely on the safeguards required by the GDPR and Turkish data protection law (standard contractual clauses or adequacy decisions).
 
@@ -107,10 +87,9 @@ Because Nodly has no accounts, you can manage much of your data directly on your
 
 - **Delete exercise history:** Settings › Delete session history.
 - **Delete all device data:** Delete the App. To delete the iCloud copy, go to iOS Settings › [your name] › iCloud › Manage Account Storage › Nodly.
-- **Withdraw analytics permission:** Settings › Privacy › Share anonymous usage data.
 - **Cancel your subscription:** iOS Settings › [your name] › Subscriptions.
 
-For any other request, email {{EMAIL}}. Because we don't know who you are, we may ask you to send the anonymous ID shown in the App under Settings › Support so we can find the related record. We respond within 30 days.
+For any other request, email ectech.nodly@gmail.com. Because we don't know who you are, we may ask you to send the anonymous ID shown in the App under Settings › Support so we can find the related record. We respond within 30 days.
 
 ## 6. Security
 
@@ -126,4 +105,4 @@ When we update this policy, we change the effective date. We announce important 
 
 ## 9. Contact
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

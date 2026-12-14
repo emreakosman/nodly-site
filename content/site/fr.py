@@ -2,7 +2,7 @@
 
 SUPPORT = """# Assistance
 
-Une question, ou quelque chose ne fonctionne pas ? Écrivez-nous à **{{EMAIL}}** ; nous répondons en général sous deux jours ouvrés. S’il s’agit de votre abonnement, joignez l’identifiant anonyme affiché dans l’app sous Réglages › Assistance, afin que nous retrouvions votre dossier.
+Une question, ou quelque chose ne fonctionne pas ? Écrivez-nous à **ectech.nodly@gmail.com** ; nous répondons en général sous deux jours ouvrés. S’il s’agit de votre abonnement, joignez l’identifiant anonyme affiché dans l’app sous Réglages › Assistance, afin que nous retrouvions votre dossier.
 
 ## Abonnement
 
@@ -86,7 +86,7 @@ T = dict(
            ("À votre rythme", "Les mouvements doivent rester lents et confortables. Si quelque chose ne va pas, arrêtez immédiatement. Nodly ne vous pousse jamais."),
            ("Pas un dispositif médical", "Nodly est une app de bien-être ; elle ne diagnostique ni ne traite aucune affection. Si vous avez un problème de nuque, consultez un professionnel de santé avant de commencer.")],
     legal_e="Mentions légales", legal_h="L’essentiel en bref.",
-    legal=[("privacy", "Politique de confidentialité", "Aucun compte, et vos données de mouvement ne quittent pas votre appareil. Nous ne recueillons de statistiques d’utilisation anonymes qu’avec votre accord. Ni publicité, ni pistage, ni vente de données."),
+    legal=[("privacy", "Politique de confidentialité", "Aucun compte, et vos données de mouvement ne quittent pas votre appareil. Ni publicité, ni pistage, ni vente de données."),
            ("terms", "Conditions d’utilisation", "Nodly est proposé par abonnement mensuel ou annuel, avec 7 jours d’essai gratuit pour les utilisateurs éligibles. Vous pouvez résilier à tout moment dans les réglages de votre compte App Store."),
            ("health", "Santé et sécurité", "Bougez lentement et uniquement dans une amplitude confortable. Arrêtez immédiatement en cas de douleur, de vertige ou d’engourdissement.")],
     more="Lire le texte complet",

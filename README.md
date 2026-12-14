@@ -51,6 +51,5 @@ Bağlantıların hepsi göreli olduğu için site hem alt yolda hem de kendi ala
 
 ## Yayından önce
 
-- `content/legal/*.md` içindeki `{{EMAIL}}`, `{{ADRES}}`/`{{ADDRESS}}`, `{{DOMAIN}}`, `{{YURURLUK_TARIHI}}`/`{{EFFECTIVE_DATE}}`, `{{BEKLEME_LISTESI_SAGLAYICISI}}`/`{{WAITLIST_PROVIDER}}` ve `{{KONUM}}`/`{{LOCATION}}` yer tutucularını doldurun.
 - Yasal metinler taslaktır; yayından önce bir avukata kontrol ettirilmesi önerilir (bkz. Nodly/legal/README.md).
-- Destek sayfasındaki `{{EMAIL}}` da doldurulmalı. Sayfa, uygulamada henüz yapılmamış abonelik ekranındaki "Satın Alımları Geri Yükle" ve Ayarlar › Aboneliği Yönet adımlarını anlatıyor; abonelik ekranı yapılınca bu adlar kontrol edilmeli.
+- Destek sayfası, uygulamada henüz yapılmamış abonelik ekranındaki "Satın Alımları Geri Yükle" ve Ayarlar › Aboneliği Yönet adımlarını anlatıyor; abonelik ekranı yapılınca bu adlar kontrol edilmeli.

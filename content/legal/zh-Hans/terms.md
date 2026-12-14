@@ -2,12 +2,12 @@
 title: 使用条款
 slug: /zh-hans/terms
 lang: zh-Hans
-effective: "{{EFFECTIVE_DATE}}"
+effective: "2026年12月14日"
 ---
 
 # Nodly 使用条款
 
-**生效日期：**{{EFFECTIVE_DATE}}
+**生效日期：**2026年12月14日
 
 下载或使用 Nodly iOS App（以下简称“本 App”），即表示您同意本条款。如果您不同意，请勿使用本 App。
 
@@ -88,4 +88,4 @@ Nodly 是为伏案工作者打造的休息教练：它提供简短的颈部、�
 
 ## 12. 联系方式
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

@@ -2,12 +2,12 @@
 title: Kullanım Koşulları
 slug: /tr/kosullar
 lang: tr
-effective: "{{YURURLUK_TARIHI}}"
+effective: "14 Aralık 2026"
 ---
 
 # Nodly Kullanım Koşulları
 
-**Yürürlük tarihi:** {{YURURLUK_TARIHI}}
+**Yürürlük tarihi:** 14 Aralık 2026
 
 Nodly iOS uygulamasını ("Uygulama") indirerek veya kullanarak bu Koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen Uygulama'yı kullanmayın.
 
@@ -88,4 +88,4 @@ Bu Koşullar Türkiye Cumhuriyeti hukukuna tabidir. Türkiye'de tüketiciyseniz,
 
 ## 12. İletişim
 
-Emre Akosman · {{EMAIL}} · {{ADRES}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

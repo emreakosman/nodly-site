@@ -2,12 +2,12 @@
 title: Termos de Uso
 slug: /pt/termos
 lang: pt-BR
-effective: "{{EFFECTIVE_DATE}}"
+effective: "14 de dezembro de 2026"
 ---
 
 # Termos de Uso do Nodly
 
-**Data de vigência:** {{EFFECTIVE_DATE}}
+**Data de vigência:** 14 de dezembro de 2026
 
 Ao baixar ou usar o app Nodly para iOS (o “App”), você concorda com estes Termos. Se não concordar, não use o App.
 
@@ -88,4 +88,4 @@ Estes Termos são regidos pelas leis da República da Turquia. Se você for cons
 
 ## 12. Contato
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

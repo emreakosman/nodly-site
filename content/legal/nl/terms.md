@@ -2,12 +2,12 @@
 title: Gebruiksvoorwaarden
 slug: /nl/voorwaarden
 lang: nl
-effective: "{{EFFECTIVE_DATE}}"
+effective: "14 december 2026"
 ---
 
 # Gebruiksvoorwaarden van Nodly
 
-**Ingangsdatum:** {{EFFECTIVE_DATE}}
+**Ingangsdatum:** 14 december 2026
 
 Door de iOS-app Nodly (de 'App') te downloaden of te gebruiken, gaat u akkoord met deze Voorwaarden. Gaat u niet akkoord, gebruik de App dan niet.
 
@@ -88,4 +88,4 @@ Op deze Voorwaarden is het recht van de Republiek Turkije van toepassing. Bent u
 
 ## 12. Contact
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

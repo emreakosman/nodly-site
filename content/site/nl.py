@@ -2,7 +2,7 @@
 
 SUPPORT = """# Support
 
-Hebt u een vraag of werkt er iets niet? Schrijf ons op **{{EMAIL}}**; we antwoorden zo snel mogelijk, meestal binnen twee werkdagen. Gaat het om uw abonnement, vermeld dan de anonieme ID die in de app staat onder Instellingen › Support, zodat we het juiste record kunnen vinden.
+Hebt u een vraag of werkt er iets niet? Schrijf ons op **ectech.nodly@gmail.com**; we antwoorden zo snel mogelijk, meestal binnen twee werkdagen. Gaat het om uw abonnement, vermeld dan de anonieme ID die in de app staat onder Instellingen › Support, zodat we het juiste record kunnen vinden.
 
 ## Abonnement
 
@@ -86,7 +86,7 @@ T = dict(
            ("In uw eigen tempo", "Bewegingen horen langzaam en prettig te voelen. Voelt iets niet goed, stop dan meteen. Nodly dwingt u nooit."),
            ("Geen medisch hulpmiddel", "Nodly is een welzijnsapp; het stelt geen diagnose en behandelt geen aandoening. Hebt u een nekaandoening, overleg dan met een zorgverlener voordat u begint.")],
     legal_e="Juridisch", legal_h="De korte versie.",
-    legal=[("privacy", "Privacybeleid", "Geen account, en uw bewegingsgegevens blijven op uw apparaat. We verzamelen alleen anonieme gebruiksstatistieken als u dat toestaat. Geen advertenties, geen tracking, geen verkoop van gegevens."),
+    legal=[("privacy", "Privacybeleid", "Geen account, en uw bewegingsgegevens blijven op uw apparaat. Geen advertenties, geen tracking, geen verkoop van gegevens."),
            ("terms", "Gebruiksvoorwaarden", "Nodly wordt aangeboden als maand- of jaarabonnement, en wie in aanmerking komt, krijgt een gratis proefperiode van 7 dagen. U kunt altijd opzeggen in de instellingen van uw App Store-account."),
            ("health", "Gezondheid en veiligheid", "Beweeg langzaam en alleen binnen een prettig bereik. Stop meteen als u pijn, duizeligheid of een doof gevoel hebt.")],
     more="Lees de volledige tekst",

@@ -2,12 +2,12 @@
 title: Condizioni d’uso
 slug: /it/termini
 lang: it
-effective: "{{EFFECTIVE_DATE}}"
+effective: "14 dicembre 2026"
 ---
 
 # Condizioni d’uso di Nodly
 
-**Data di entrata in vigore:** {{EFFECTIVE_DATE}}
+**Data di entrata in vigore:** 14 dicembre 2026
 
 Scaricando o utilizzando l’app iOS Nodly (l’“App”), Lei accetta le presenti Condizioni. Se non le accetta, La preghiamo di non utilizzare l’App.
 
@@ -88,4 +88,4 @@ Le presenti Condizioni sono disciplinate dalle leggi della Repubblica di Turchia
 
 ## 12. Contatti
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

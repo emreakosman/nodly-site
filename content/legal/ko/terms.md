@@ -2,12 +2,12 @@
 title: 이용 약관
 slug: /ko/terms
 lang: ko
-effective: "{{EFFECTIVE_DATE}}"
+effective: "2026년 12월 14일"
 ---
 
 # Nodly 이용 약관
 
-**시행일:** {{EFFECTIVE_DATE}}
+**시행일:** 2026년 12월 14일
 
 Nodly iOS 앱(이하 "앱")을 다운로드하거나 사용하면 본 약관에 동의하는 것으로 간주됩니다. 동의하지 않는다면 앱을 사용하지 마세요.
 
@@ -88,4 +88,4 @@ Nodly는 책상에서 일하는 사람을 위한 휴식 코치입니다. 짧은 
 
 ## 12. 연락처
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul

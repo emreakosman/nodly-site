@@ -2,7 +2,7 @@
 
 SUPPORT = """# Suporte
 
-Tem alguma dúvida ou algo não está funcionando? Escreva para **{{EMAIL}}** e responderemos o quanto antes, normalmente em até dois dias úteis. Se for sobre a sua assinatura, inclua o ID anônimo exibido no app em Ajustes › Suporte, para encontrarmos o registro certo.
+Tem alguma dúvida ou algo não está funcionando? Escreva para **ectech.nodly@gmail.com** e responderemos o quanto antes, normalmente em até dois dias úteis. Se for sobre a sua assinatura, inclua o ID anônimo exibido no app em Ajustes › Suporte, para encontrarmos o registro certo.
 
 ## Assinatura
 
@@ -86,7 +86,7 @@ T = dict(
            ("No seu ritmo", "Os movimentos devem ser lentos e confortáveis. Se algo não parecer bem, pare imediatamente. O Nodly nunca pressiona você."),
            ("Não é um dispositivo médico", "O Nodly é um app de bem-estar; não diagnostica nem trata nenhuma condição. Se você tem algum problema no pescoço, consulte um profissional de saúde antes de começar.")],
     legal_e="Informações legais", legal_h="A versão resumida.",
-    legal=[("privacy", "Política de Privacidade", "Sem conta, e seus dados de movimento ficam no seu dispositivo. Só coletamos estatísticas de uso anônimas se você permitir. Sem anúncios, sem rastreamento, sem venda de dados."),
+    legal=[("privacy", "Política de Privacidade", "Sem conta, e seus dados de movimento ficam no seu dispositivo. Sem anúncios, sem rastreamento, sem venda de dados."),
            ("terms", "Termos de Uso", "O Nodly é oferecido como assinatura mensal ou anual, e usuários elegíveis têm 7 dias de teste grátis. Você pode cancelar quando quiser nos ajustes da sua conta da App Store."),
            ("health", "Saúde e segurança", "Mova-se devagar e só dentro de uma amplitude confortável. Pare imediatamente se sentir dor, tontura ou dormência.")],
     more="Ler o texto completo",

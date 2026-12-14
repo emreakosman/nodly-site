@@ -2,12 +2,12 @@
 title: 使用條款
 slug: /zh-hant/terms
 lang: zh-Hant
-effective: "{{EFFECTIVE_DATE}}"
+effective: "2026 年 12 月 14 日"
 ---
 
 # Nodly 使用條款
 
-**生效日期：** {{EFFECTIVE_DATE}}
+**生效日期：** 2026 年 12 月 14 日
 
 下載或使用 Nodly iOS App（以下稱「本 App」），即表示您同意本條款。如果您不同意，請勿使用本 App。
 
@@ -88,4 +88,4 @@ Nodly 是為桌前工作者設計的休息教練：提供簡短的頸部、桌�
 
 ## 12. 聯絡方式
 
-Emre Akosman · {{EMAIL}} · {{ADDRESS}}
+Emre Akosman · ectech.nodly@gmail.com · Hürriyet, Garip. 34876 İstanbul
