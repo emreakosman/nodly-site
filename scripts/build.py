@@ -47,7 +47,7 @@ T = {lang: c["T"] for lang, c in COPY.items()}
 SUPPORT = {lang: c["SUPPORT"] for lang, c in COPY.items()}
 
 # Replace with the App Store link once the app is live.
-APP_STORE_URL = "#"
+APP_STORE_URL = "https://apps.apple.com/app/id6830778272"
 
 LEGAL_FILES = {
     ("en", "privacy"): "privacy-policy.md",
